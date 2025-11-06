@@ -1,0 +1,16 @@
+{
+  "name": "bryce-scf-nodejs",
+  "version": "1.0.0",
+  "description": "**中文** | [English](./README_EN.md)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc && cp dist/main.js ./index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
